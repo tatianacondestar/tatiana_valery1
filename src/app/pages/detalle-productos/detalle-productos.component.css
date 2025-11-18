@@ -1,0 +1,32 @@
+.detalle-card {
+  width: 60%;
+  margin: 40px auto;
+  display: flex;
+  gap: 20px;
+  padding: 25px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.detalle-img {
+  width: 45%;
+  border-radius: 15px;
+}
+
+.info {
+  width: 50%;
+}
+
+.btn {
+  background: #ff5599;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e54885;
+}
